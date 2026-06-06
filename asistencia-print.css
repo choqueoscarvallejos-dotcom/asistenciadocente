@@ -1,0 +1,178 @@
+.sheet-title h2 {
+  font-size: 30px;
+  line-height: 1.05;
+}
+
+.sheet-title h1 {
+  font-size: 26px;
+  line-height: 1.08;
+}
+
+.sheet-title p {
+  font-size: 14px;
+}
+
+.sheet-logo {
+  width: 74px;
+  height: 74px;
+}
+
+.date-box th {
+  font-size: 13px;
+  padding: 7px 10px;
+}
+
+.date-box td {
+  font-size: 13px;
+  padding: 7px 10px;
+}
+
+.sheet-table {
+  font-size: 13px;
+}
+
+.sheet-table th {
+  font-size: 12px;
+  padding: 8px 6px;
+}
+
+.sheet-table td {
+  font-size: 12px;
+  padding: 8px 6px;
+}
+
+.name-cell {
+  font-size: 12px;
+}
+
+.attendance-table {
+  font-size: 12px;
+}
+
+.attendance-table th {
+  font-size: 11px;
+  padding: 5px 5px;
+}
+
+.attendance-table td {
+  font-size: 11px;
+  line-height: 1.2;
+  padding: 4px 5px;
+}
+
+.attendance-table .name-cell {
+  font-size: 11.5px;
+}
+
+.attendance-table .signature-cell {
+  min-width: 190px;
+  padding: 6px 8px;
+}
+
+.attendance-table .signature-cell img {
+  width: 230px;
+  max-width: 100%;
+  max-height: 96px;
+  filter: brightness(0) saturate(100%) invert(17%) sepia(99%) saturate(4217%) hue-rotate(224deg) brightness(93%) contrast(111%);
+  object-fit: contain;
+  object-position: center;
+  mix-blend-mode: multiply;
+}
+
+@media print {
+  .attendance-table .col-name {
+    width: 150px !important;
+  }
+
+  .attendance-table .col-course {
+    width: 62px !important;
+  }
+
+  .attendance-table .col-subject {
+    width: 78px !important;
+  }
+
+  .attendance-table .col-content {
+    width: 128px !important;
+  }
+
+  .attendance-table .col-time {
+    width: 46px !important;
+  }
+
+  .attendance-table .col-sign {
+    width: 230px !important;
+  }
+
+  .attendance-table .col-notes {
+    width: 90px !important;
+  }
+
+  .sheet-title h2 {
+    font-size: 24px !important;
+  }
+
+  .sheet-title h1 {
+    font-size: 22px !important;
+  }
+
+  .sheet-title p {
+    font-size: 12px !important;
+  }
+
+  .sheet-logo {
+    width: 84px !important;
+    height: 84px !important;
+  }
+
+  .date-box th,
+  .date-box td {
+    font-size: 11px !important;
+    padding: 6px 8px !important;
+  }
+
+  .sheet-table {
+    font-size: 10.5px !important;
+  }
+
+  .sheet-table th,
+  .sheet-table td {
+    font-size: 10px !important;
+    padding: 6px 5px !important;
+  }
+
+  .name-cell {
+    font-size: 10.5px !important;
+  }
+
+  .attendance-table {
+    font-size: 10px !important;
+  }
+
+  .attendance-table th {
+    font-size: 9.5px !important;
+    padding: 4px 4px !important;
+  }
+
+  .attendance-table td {
+    font-size: 9.8px !important;
+    line-height: 1.18 !important;
+    padding: 3px 4px !important;
+  }
+
+  .attendance-table .name-cell {
+    font-size: 10px !important;
+  }
+
+  .attendance-table .signature-cell {
+    width: 230px !important;
+    min-width: 230px !important;
+    padding: 6px 8px !important;
+  }
+
+  .attendance-table .signature-cell img {
+    width: 220px !important;
+    max-width: none !important;
+    max-height: 110px !important;
+  }
+}
